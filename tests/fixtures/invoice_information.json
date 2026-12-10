@@ -1,0 +1,25 @@
+{
+  "invoiceInformation": {
+    "id": "01234567-89ab-4cde-8f01-23456789abcd",
+    "invId": 1001,
+    "invoiceType": "OneTime",
+    "created": "2026-08-14T10:00:00+00:00",
+    "modified": "2026-08-14T10:01:00+00:00",
+    "merchantLogin": "demo",
+    "culture": "ru",
+    "outSum": 245.5,
+    "expirationDate": "2026-12-31T20:59:59+00:00",
+    "description": "Оплата заказа 1001",
+    "invoiceItems": [],
+    "isCustomerNotificationEmailSent": false,
+    "invoiceStatus": "NotPaid",
+    "invoicePaymentUrl": "https://auth.robokassa.ru/merchant/Invoice/AbCdEfGhIjKlMnOpQrStUv",
+    "shortInvoicePaymentUrl": null,
+    "aliases": ["BankCard", "SBP"],
+    "userFields": { "order_source": "website" },
+    "payments": [{ "Type": "Cashless", "Sum": 245.5 }],
+    "isWithoutFreeSale": false,
+    "unknownFutureProperty": "ignored"
+  },
+  "isSuccess": true
+}

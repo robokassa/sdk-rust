@@ -1,0 +1,25 @@
+{
+  "IsSuccess": true,
+  "Errors": [],
+  "Data": {
+    "ReceiptRegistrationResults": [
+      {
+        "IsSuccess": false,
+        "Identifier": "order-1002",
+        "OpId": 111,
+        "ReceiptId": 0,
+        "ReceiptType": 0,
+        "Errors": [{"Text": "Unable to find operation with id: 111", "Type": "ValidationError"}]
+      },
+      {
+        "IsSuccess": true,
+        "Identifier": "order-1001",
+        "IdempotencyKey": "order-1001-sell",
+        "OpId": 123456789,
+        "ReceiptId": 9876543,
+        "ReceiptType": "Sell",
+        "Errors": []
+      }
+    ]
+  }
+}

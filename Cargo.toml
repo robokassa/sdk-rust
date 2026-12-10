@@ -1,0 +1,61 @@
+[package]
+name = "robokassa"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Typed Rust SDK for Robokassa payments and notifications"
+license = "MIT"
+repository = "https://github.com/robokassa/sdk-rust"
+homepage = "https://docs.robokassa.ru/"
+documentation = "https://docs.rs/robokassa"
+readme = "README.md"
+keywords = ["robokassa", "payments", "sdk"]
+categories = ["api-bindings"]
+exclude = [".github/"]
+
+[features]
+default = ["http"]
+receipt = ["dep:serde", "dep:serde_json", "rust_decimal/serde-with-arbitrary-precision"]
+http = ["receipt", "dep:base64", "dep:time", "dep:hmac", "dep:quick-xml", "dep:reqwest", "dep:rustls-pki-types", "dep:rustls-webpki", "dep:url", "dep:uuid"]
+
+[dependencies]
+base64 = { version = "0.22", optional = true }
+time = { version = "0.3.55", default-features = false, features = ["std", "serde", "formatting", "parsing", "macros"], optional = true }
+form_urlencoded = "1.2"
+hmac = { version = "0.12", optional = true }
+md-5 = "0.10"
+percent-encoding = "2.3"
+quick-xml = { version = "0.41", features = ["serialize"], optional = true }
+reqwest = { version = "0.13", default-features = false, features = ["rustls"], optional = true }
+ripemd = "0.1"
+rust_decimal = { version = "1.36", default-features = false, features = ["std"] }
+rustls-pki-types = { version = "1.12", features = ["std"], optional = true }
+rustls-webpki = { version = "0.103", features = ["aws-lc-rs"], optional = true }
+serde = { version = "1", features = ["derive"], optional = true }
+serde_json = { version = "1", features = ["arbitrary_precision"], optional = true }
+sha1 = "0.10"
+sha2 = "0.10"
+subtle = "2.6"
+thiserror = "2"
+zeroize = "1.8"
+uuid = { version = "1", features = ["serde"], optional = true }
+url = { version = "2.5", features = ["serde"], optional = true }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "io-util", "time"] }
+
+[[example]]
+name = "create_invoice"
+required-features = ["http"]
+
+[[example]]
+name = "operation_state"
+required-features = ["http"]
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[lints.clippy]
+unwrap_used = "warn"
+expect_used = "warn"

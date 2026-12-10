@@ -1,0 +1,25 @@
+{
+  "IsSuccess": true,
+  "Errors": [],
+  "Data": {
+    "Receipts": [{
+      "Id": 9876543,
+      "OpId": 123456789,
+      "Type": "Sell",
+      "TaxScheme": "UsnIncome",
+      "Url": "https://my-shop.example",
+      "Client": {"Email": "buyer@example.com"},
+      "Items": [{"Name": "Футболка", "Quantity": 2, "Cost": 1500, "Sum": 3000, "VatType": "None", "PaymentMethod": "FullPayment", "PaymentObject": "Commodity"}],
+      "Payments": [{"Type": "Cashless", "Sum": 3000}],
+      "FiscalDataList": [{
+        "Status": "Done",
+        "Uuid": "3f2b8c1e-7a4d-4e8b-9c51-2d6f0a9e1b77",
+        "FiscalNumber": "7380440800123456",
+        "FiscalDocumentNumber": "1234",
+        "FiscalDocumentAttribute": "3456789012",
+        "FiscalDate": "2026-11-30T14:05:00",
+        "OfdReceiptUrl": "https://ofd.example/receipt/abc"
+      }]
+    }]
+  }
+}

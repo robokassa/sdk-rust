@@ -1,0 +1,17 @@
+{
+  "Code": "0",
+  "Description": "ok",
+  "Statuses": [
+    {
+      "Id": "245932797",
+      "Code": "Done",
+      "Description": "Done",
+      "FnNumber": "7381440800567076",
+      "FiscalDocumentNumber": "3054",
+      "FiscalDocumentAttribute": "2382159011",
+      "Num": "1",
+      "FiscalType": "Income",
+      "FiscalDate": "21.11.2025 15:51:00"
+    }
+  ]
+}

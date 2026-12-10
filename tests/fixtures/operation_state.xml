@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OperationStateResponse xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://merchant.roboxchange.com/WebService/">
+  <Result>
+    <Code>0</Code>
+    <Description>Успешно</Description>
+  </Result>
+  <State>
+    <Code>100</Code>
+    <RequestDate>2026-07-22T10:00:00.1234567+03:00</RequestDate>
+    <StateDate>2026-07-22T09:59:00+03:00</StateDate>
+  </State>
+  <Info>
+    <IncCurrLabel>RUB</IncCurrLabel>
+    <IncSum>123456789012345.1234567</IncSum>
+    <IncAccount>4111****1111</IncAccount>
+    <PaymentMethod>
+      <Code>BankCard</Code>
+      <Description>Банковская карта</Description>
+    </PaymentMethod>
+    <OutCurrLabel>RUB</OutCurrLabel>
+    <OutSum>245.500000</OutSum>
+    <OpKey>operation-key</OpKey>
+    <BankCardRRN>001234567890</BankCardRRN>
+  </Info>
+  <UserFields>
+    <Field><Name>Shp_order</Name><Value>заказ &amp; доставка</Value></Field>
+    <Field><Name>Shp_empty</Name><Value /></Field>
+  </UserFields>
+</OperationStateResponse>

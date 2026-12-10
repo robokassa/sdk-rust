@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CurrenciesList xmlns="http://merchant.roboxchange.com/WebService/">
+  <Result><Code>0</Code><Description>Успешно</Description></Result>
+  <Groups>
+    <Group Code="BankCard" Description="Банковской картой">
+      <Items>
+        <Currency Label="BankCardPSR" Alias="BankCard" Name="Банковская карта" />
+        <Currency Label="SberPayPSR" Alias="SberPay" Name="SberPay" MinValue="1.00" MaxValue="20000000.00" />
+        <Currency Label="SBPPSR" Alias="SBP" Name="СБП &amp; банк" MaxValue="1000000" />
+        <Currency Label="NewProviderPNR" Alias="NewProvider" Name="Новый способ" MinValue="0.0000001" MaxValue="123456789012345.1234567" />
+      </Items>
+    </Group>
+    <Group Code="Other" Description="Другие">
+      <Items><Currency Label="SBPExtraPSR" Alias="SBP" Name="СБП" MinValue="10" MaxValue="1000" /></Items>
+    </Group>
+    <Group Code="Empty" />
+  </Groups>
+</CurrenciesList>

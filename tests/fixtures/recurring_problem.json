@@ -1,0 +1,8 @@
+{
+  "type": "https://tools.ietf.org/html/rfc9110#section-15.6.1",
+  "title": "Internal error",
+  "status": 500,
+  "detail": "Recurring: Internal ERROR occurred",
+  "instance": "Recurring",
+  "traceId": "00-c2f78a888cbc57012f0fd49540ae996b-05591a05035c0377-00"
+}
